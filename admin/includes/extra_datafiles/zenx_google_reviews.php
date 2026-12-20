@@ -1,0 +1,6 @@
+<?php
+if (!defined('FILENAME_ZENX_GOOGLE_REVIEWS')) define('FILENAME_ZENX_GOOGLE_REVIEWS', 'zenx_google_reviews');
+// Legacy alias for cross-plugin/template references (dual-read).
+if (!defined('FILENAME_JNS_GOOGLE_REVIEWS')) define('FILENAME_JNS_GOOGLE_REVIEWS', 'zenx_google_reviews');
+// Preserved JNS_TPL_* configuration keys keep their names; zenX-named aliases dual-read them.
+foreach (['GREVIEWS_ENABLED','GREVIEWS_HEADING','GREVIEWS_STYLE','GREVIEWS_MERCHANT_ID','GREVIEWS_PLACE_ID','GREVIEWS_PLACES_API_KEY','GREVIEWS_MIN_RATING','GREVIEWS_LIMIT','GREVIEWS_AUTOSCROLL','GREVIEWS_SPEED','GREVIEWS_URL','GREVIEWS_BADGE_ENABLED','GREVIEWS_BADGE_POSITION','GREVIEWS_BADGE_MODE','GREVIEWS_BADGE_RATING','GREVIEWS_BADGE_COUNT','GREVIEWS_OPTIN_ENABLED','GREVIEWS_DELIVERY_DAYS','TESTIMONIALS_ENABLED','TESTIMONIALS_HEADING','TESTIMONIALS_LAYOUT','TESTIMONIALS_ENTRIES'] as $zenxTplKey) { if (!defined('ZENX_TPL_' . $zenxTplKey) && defined('JNS_TPL_' . $zenxTplKey)) define('ZENX_TPL_' . $zenxTplKey, constant('JNS_TPL_' . $zenxTplKey)); }
