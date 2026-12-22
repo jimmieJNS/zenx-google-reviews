@@ -1,6 +1,6 @@
-# zenX Google Reviews v1.0.2
+# zenX Google Reviews v1.0.3
 One module for: Google rating badge (Google merchant shop widget, bottom-left/right), checkout-success survey opt-in (off by default), homepage Google reviews section settings, and testimonials.
-Admin: Configuration > zenX Google Reviews.
+Admin: Configuration > zenX Google Reviews (tabs: Badge & Opt-in, Homepage Reviews, Testimonials, Help; search, expand/collapse, sticky save).
 Notes: Badge shows only when Google has shop data for the visitor's country and Google Customer Reviews is on in Merchant Center. Opt-in needs the real Merchant Center merchant ID.
 
 Fallback badge: own dismissible badge from cached Google reviews; mode setting in admin (fallback default / google / both).
@@ -15,7 +15,7 @@ display, and the badge/opt-in still work.
 
 ## Install / upgrade
 Copy `ZenxGoogleReviews` into `zc_plugins/` (so the plugin lives at
-`zc_plugins/ZenxGoogleReviews/v1.0.2/`), then Admin > Modules > Plugin
+`zc_plugins/ZenxGoogleReviews/v1.0.3/`), then Admin > Modules > Plugin
 Manager > Install (or Upgrade). Then set your Merchant Center merchant
 ID, Google Place ID and reviews link in Configuration > zenX Google
 Reviews. The Places API key is optional and only used for review refresh.
